@@ -42,6 +42,7 @@ Master's student in Information Engineering and Computer Science, building pract
 
 ### 1335 Image Processing
 
+- [Skin Lesion Image Processing](https://github.com/melovinasjr/skin-lesion-image-processing): normalization, hair removal, CLAHE enhancement, Otsu segmentation, and Random Forest classification using synthetic demo data; academic use only.
 - [Manual Histogram Equalization](https://github.com/melovinasjr/manual-histogram-equalization): manual histogram computation, CDF equalization, RGB equalization, and brightness-based enhancement.
 - [Manual Canny Edge Detection](https://github.com/melovinasjr/manual-canny-edge-detection): full Canny pipeline implemented without `cv2.Canny`.
 - [Interactive Graph Cut Segmentation](https://github.com/melovinasjr/interactive-graph-cut-segmentation): foreground/background segmentation using user seeds, GMMs, graph construction, and min-cut optimization.
@@ -64,4 +65,4 @@ See the grouped index: [Academic Coursework](https://github.com/melovinasjr/acad
 
 - Email: melovinasjr@gmail.com
 - LinkedIn: https://www.linkedin.com/in/ermelovinasjr/
-- Portfolio: https://melo-portfolio.onrender.com/
+- Portfolio: https://ermelo-portfolio.lovable.app/
