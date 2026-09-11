@@ -1,12 +1,26 @@
 # Hi, I'm Ermelo Viñas Jr. (阿洛)
 
-Master's student in Information Engineering and Computer Science, building practical projects in image processing, data structures, and AI-assisted development.
+Engineer and Master's student in Information Engineering and Computer Science at Feng Chia University, with a Bachelor's degree in Electronics and Communications Engineering. I build practical projects that connect software, data, systems, and applied research.
 
-## Current Focus
+## Current Coursework
 
-- Implementing image processing algorithms from first principles
-- Strengthening data structures and algorithmic problem solving in C and Java
-- Building a clearer portfolio around coursework, experiments, and applied software projects
+- Advanced Software Engineering
+- Data Mining
+- Operating Systems
+- Advanced Cryptography
+
+These courses are strengthening my foundations in software engineering, data analysis and machine learning, computer systems, and cybersecurity and cryptography.
+
+## Technical Interests
+
+- Artificial Intelligence
+- Machine Learning
+- Data Mining
+- Information Security
+- Cryptography
+- Software Engineering
+- Manufacturing Process Optimization
+- Applied Research
 
 ## Tech Stack
 
@@ -36,9 +50,8 @@ Master's student in Information Engineering and Computer Science, building pract
   <img src="assets/tech-icons/jni.gif" width="96" alt="JNI" />
   <img src="assets/tech-icons/swing.gif" width="96" alt="Java Swing" />
 </p>
-- Interests: AI-assisted development, computer vision, software engineering, data structures
 
-## Featured Coursework
+## Selected Coursework Projects
 
 ### 1335 Image Processing
 
