@@ -53,6 +53,10 @@ These courses are strengthening my foundations in software engineering, data ana
 
 ## Selected Coursework Projects
 
+### Advanced Cryptography
+
+- [IoT Authentication with P-256](https://github.com/melovinasjr/ECC-IoT-Authentication) — Final project. I used a Python simulation to study how an IoT sensor and server can recover when the sensor misses an authentication reply.
+
 ### 1335 Image Processing
 
 - [Skin Lesion Image Processing](https://github.com/melovinasjr/skin-lesion-image-processing): normalization, hair removal, CLAHE enhancement, Otsu segmentation, and Random Forest classification using synthetic demo data; academic use only.
